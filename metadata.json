@@ -1,0 +1,8 @@
+{
+  "name": "Hazare Calculator",
+  "description": "Fast, effortless scorekeeper for the Nepali card game Hazare (Hazari) with automatic 360-point calculation, dealer tracking, hand rankings, and match history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
